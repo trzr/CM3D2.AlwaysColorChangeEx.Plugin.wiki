@@ -6,8 +6,8 @@ iniファイルの項目を以下に示す。
 | キー                 |型      |デフォルト | 説明            
 |:---------------------|:-----:|:--------:|:----------------
 |ToggleWindow          |KeyCode| F12       | メニュー表示キー
-|ToggleWindowModifier  |KeyCode| -         | メニュー表示キーの修飾キー(カンマ区切りで複数指定可)
-|PresetPath            |string | --        | プリセット保存先パス（旧xmlファイル向けパス）
+|ToggleWindowModifier  |KeyCode| -         | メニュー表示キーの修飾キー<br>(カンマ区切りで複数指定可)<br>複数指定時はいずれか一つの修飾キーで有効になる
+|PresetPath            |string | --        | プリセット保存先パス **[deprecated]**<br>（旧xmlファイルのパス）
 |PresetDirPath         |string | --        | プリセット保存先パス
 |SliderShininessMax    | float |  20       | Shininessスライダの最大値
 |SliderShininessMin    | float |   0       | Shininessスライダの最小値
@@ -29,9 +29,10 @@ iniファイルの項目を以下に示す。
 |SliderFloatVal3Min    | float |   0       | FloatValue3スライダの最小値
 |ToonTexAddon          | string|  --       | ドロップダウン追加texリスト (0.1.0.1～)
 |DisplaySlotName       | bool  |  false    | ボタン横にスロット名を表示 (0.1.1.0～)
-|EnableMask            | bool  |  true     | falseに設定することでマスク選択で一部アイテム(身体等）を無効化する
+|EnableMask            | bool  |  true     | falseでマスク選択画面において<br>一部アイテム(身体等)を無効化
 
 ##### 記述例
+以下の設定では、Shift+F12でウィンドウの開閉が可能になります。
 
 ~~~ ini
 ; 設定ファイル
