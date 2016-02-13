@@ -6,7 +6,9 @@ iniファイルの項目を以下に示す。
 | キー                 |型      |デフォルト | 説明            
 |:---------------------|:-----:|:--------:|:----------------
 |ToggleWindow          |KeyCode| F12       | メニュー表示キー
-|PresetPath            |string | --        | プリセット保存先パス
+|ToggleWindowModifier  |KeyCode| -         | メニュー表示キーの修飾キー(カンマ区切りで複数指定可)
+|PresetPath            |string | --        | プリセット保存先パス（旧xmlファイル向けパス）
+|PresetDirPath         |string | --        | プリセット保存先パス
 |SliderShininessMax    | float |  20       | Shininessスライダの最大値
 |SliderShininessMin    | float |   0       | Shininessスライダの最小値
 |SliderOutlineWidthMax | float |   0.1     | OutlineWidthスライダの最大値
@@ -27,6 +29,7 @@ iniファイルの項目を以下に示す。
 |SliderFloatVal3Min    | float |   0       | FloatValue3スライダの最小値
 |ToonTexAddon          | string|  --       | ドロップダウン追加texリスト (0.1.0.1～)
 |DisplaySlotName       | bool  |  false    | ボタン横にスロット名を表示 (0.1.1.0～)
+|EnableMask            | bool  |  true     | falseに設定することでマスク選択で一部アイテム(身体等）を無効化する
 
 ##### 記述例
 
@@ -35,9 +38,12 @@ iniファイルの項目を以下に示す。
 [Config]
 ; ウィンドウ開閉キー
 ToggleWindow=F12
-; AlwaysColroChangeEx.xmlの保存先パス
-PresetPath=C:\Games\KISS\CM3D2\Sybaris\Plugins\UnityInjector\Config
-; slider range
+; ウィンドウ開閉 修飾キー(Unityのキーコード指定：右・左の区別が必要）
+; 複数指定時もいずれか一つが押されれば良い
+ToggleWindowModifier=LeftShift,RightShift
+; プリセット保存パス
+PresetDirPath=C:\Games\KISS\CM3D2\Sybaris\UnityInjector\Config\ACCPresets
+; スライダー範囲
 SliderShininessMax=50
 SliderShininessMin=0
 SliderOutlineWidthMax=0.1
@@ -59,5 +65,6 @@ SliderFloatVal3Min=0
 ; ToonTamp/ShadowRateToonのドロップダウンリストの
 ; 追加texファイル(カンマ区切り、.tex不要)
 ToonTexAddon=toonGold,toonKuro,toonShiro
-;DisplaySlotName=true
+;EnableMask=true
+
 ~~~
