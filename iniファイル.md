@@ -6,7 +6,7 @@ iniファイルの項目を以下に示す。
 | キー                 |型      |デフォルト | 説明            
 |:---------------------|:-----:|:--------:|:----------------
 |ToggleWindow          |KeyCode| F12       | メニュー表示キー
-|ToggleWindowModifier  |KeyCode| -         | メニュー表示キーの修飾キー<br>(カンマ区切りで複数指定可)<br>複数指定時はいずれか一つの修飾キーで有効になる
+|ToggleWindowModifier  |KeyCode| -         | メニュー表示キーの修飾キー<br> (カンマ区切りで複数指定可)<br> 指定キーのいずれか一つで判定
 |PresetPath            |string | --        | プリセット保存先パス **[deprecated]**<br>（旧xmlファイルのパス）
 |PresetDirPath         |string | --        | プリセット保存先パス
 |SliderShininessMax    | float |  20       | Shininessスライダの最大値
@@ -40,7 +40,7 @@ iniファイルの項目を以下に示す。
 ; ウィンドウ開閉キー
 ToggleWindow=F12
 ; ウィンドウ開閉 修飾キー(Unityのキーコード指定：右・左の区別が必要）
-; 複数指定時もいずれか一つが押されれば良い
+; 複数指定時も、ToggleWindowに加えて下記のいずれか一つが押されれば良い
 ToggleWindowModifier=LeftShift,RightShift
 ; プリセット保存パス
 PresetDirPath=C:\Games\KISS\CM3D2\Sybaris\UnityInjector\Config\ACCPresets
