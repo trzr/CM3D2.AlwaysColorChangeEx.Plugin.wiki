@@ -87,5 +87,14 @@ SliderFloatVal3Min=0
 ToonTexAddon=toonGold,toonKuro,toonShiro
 ;ToonComboAutoApply=true
 ;EnableMask=true
+~~~
 
+
+##### 記述例2
+以下の設定では、追加されたtoonを選択可能になります。(暫定処置）
+
+~~~ ini
+; 設定ファイル
+[Config]
+ToonTexAddon=toonblackmm1,toonblackm1,toongraymm1,toongraym1,toonpurplemm1,toonpurplem1,toonredmmm1,toonredmm1,toonredm1,toonyellowa4,toondressmm_shadow,toondressm_shadow
 ~~~
