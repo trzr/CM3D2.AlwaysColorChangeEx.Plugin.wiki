@@ -50,10 +50,10 @@ iniファイルの項目を以下に示す。
 |DisplaySlotName       | bool  |  false    | ボタン横にスロット名を表示 (0.1.1.0～)
 |EnableMask            | bool  |  true     | falseでマスク選択画面において<br>一部アイテム(身体等)を無効化
 |SSWithoutUI           | bool  |  false    | スクリーンショット時にUIを自動で隠すか (0.2.9.0～)
-|EnableScenes          | string | -        | 有効化するシーン番号（カンマ区切り）
-|DisableScenes         | string | -        | 無効化するシーン番号（カンマ区切り）
-|EnableOHScenes        | string | -        | Chu-B版で有効化するシーン番号（カンマ区切り）
-|DisableOHScenes       | string | -        | Chu-B版で無効化するシーン番号（カンマ区切り）
+|EnableScenes          | string | -        | 有効化するシーン番号（カンマ区切り） (0.2.9.0～)
+|DisableScenes         | string | -        | 無効化するシーン番号（カンマ区切り） (0.2.9.0～)
+|EnableOHScenes        | string | -        | Chu-B版で有効化するシーン番号（カンマ区切り） (0.2.9.0～)
+|DisableOHScenes       | string | -        | Chu-B版で無効化するシーン番号（カンマ区切り） (0.2.9.0～)
 
 #### ○設定例１: UI表示キーの変更
 以下の設定では、Shift+F12でウィンドウの開閉が可能になります。
@@ -69,7 +69,9 @@ ToggleWindowModifier=shift
 ~~~
 
 
-#### ○設定例２: 通常版・Chu-B版ともに、エディット画面と撮影モードで動作しないようにする場合
+#### ○設定例２: エディット画面と撮影モードで動作しないようにする場合  
+
+通常版・Chu-B版ともに設定した例です。
 
 ~~~ ini
 ; 設定ファイル
