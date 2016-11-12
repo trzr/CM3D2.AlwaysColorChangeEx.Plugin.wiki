@@ -7,7 +7,6 @@ iniファイルの項目を以下に示す。
 |:---------------------|:-----:|:--------:|:----------------
 |ToggleWindow          |KeyCode| F12       | メニュー表示キー
 |ToggleWindowModifier  |string | -         | メニュー表示キーの修飾キー(alt, control, shiftを指定可能)<br> (カンマ区切りで複数指定可)<br> 指定キーのいずれか一つで判定
-|PresetPath            |string | --        | プリセット保存先パス **[deprecated]**<br>（旧xmlファイルのパス）
 |PresetDirPath         |string | --        | プリセット保存先パス
 |SliderShininessMax    | float |  20       | Shininessスライダの最大値
 |SliderShininessMin    | float |   0       | Shininessスライダの最小値
@@ -15,7 +14,7 @@ iniファイルの項目を以下に示す。
 |SliderOutlineWidthMin | float |   0       | OutlineWidthスライダの最小値
 |SliderRimPowerMax     | float | 200       | RimPowerスライダの最大値
 |SliderRimPowerMin     | float |-200       | RimPowerスライダの最小値
-|SliderRimShiftMax     | float |   5       | RimShiftスライダの最大値
+|SliderRimShiftMax     | float |   1       | RimShiftスライダの最大値
 |SliderRimShiftMin     | float |   0       | RimShiftスライダの最小値
 |SliderHiRateMax       | float |   1       | HiRateスライダの最大値
 |SliderHiRateMin       | float |   0       | HiRateスライダの最小値
@@ -33,11 +32,11 @@ iniファイルの項目を以下に示す。
 |EditOutlineWidthMin   | float |   0       | OutlineWidthテキスト入力最小値
 |EditRimPowerMax       | float | 10000     | RimPowerテキスト入力最大値
 |EditRimPowerMin       | float |-10000     | RimPowerテキスト入力最小値
-|EditRimShiftMax       | float |  10       | RimShiftテキスト入力最大値
+|EditRimShiftMax       | float |   5       | RimShiftテキスト入力最大値
 |EditRimShiftMin       | float |   0       | RimShiftテキスト入力最小値
 |EditHiRateMax         | float | 100       | HiRateテキスト入力最大値
 |EditHiRateMin         | float |   0       | HiRateテキスト入力最小値
-|EditHiPowMax          | float |  100      | HiPowテキスト入力最大値
+|EditHiPowMax          | float | 100      | HiPowテキスト入力最大値
 |EditHiPowMin          | float |   0.00001 | HiPowテキスト入力最小値
 |EditFloatVal1Max      | float | 500       | FloatValue1テキスト入力最大値
 |EditFloatVal1Min      | float |   0       | FloatValue1テキスト入力最小値
@@ -45,12 +44,18 @@ iniファイルの項目を以下に示す。
 |EditFloatVal2Min      | float | -50       | FloatValue2テキスト入力最小値
 |EditFloatVal3Max      | float |  50       | FloatValue3テキスト入力最大値
 |EditFloatVal3Min      | float |   0       | FloatValue3テキスト入力最小値
+|ToonTex               | string|  --       | ドロップダウンtexリスト (0.2.9.0～)
 |ToonTexAddon          | string|  --       | ドロップダウン追加texリスト (0.1.0.1～)
 |ToonComboAutoApply    | bool  |  true     | ドロップダウン選択時に自動適用(0.2.2.0～)
 |DisplaySlotName       | bool  |  false    | ボタン横にスロット名を表示 (0.1.1.0～)
 |EnableMask            | bool  |  true     | falseでマスク選択画面において<br>一部アイテム(身体等)を無効化
+|SSWithoutUI           | bool  |  false    | スクリーンショット時にUIを自動で隠すか (0.2.9.0～)
+|EnableScenes          | string | -        | 有効化するシーン番号（カンマ区切り）
+|DisableScenes         | string | -        | 無効化するシーン番号（カンマ区切り）
+|EnableOHScenes        | string | -        | Chu-B版で有効化するシーン番号（カンマ区切り）
+|DisableOHScenes       | string | -        | Chu-B版で無効化するシーン番号（カンマ区切り）
 
-##### 記述例
+#### ○設定例１: UI表示キーの変更
 以下の設定では、Shift+F12でウィンドウの開閉が可能になります。
 
 ~~~ ini
@@ -61,40 +66,16 @@ ToggleWindow=F12
 ; ウィンドウ開閉 修飾キー(alt, control, shiftを指定可能）
 ; 複数指定時も、ToggleWindowに加えて下記のいずれか一つが押されれば良い
 ToggleWindowModifier=shift
-; プリセット保存パス
-PresetDirPath=C:\Games\KISS\CM3D2\Sybaris\UnityInjector\Config\ACCPresets
-; スライダー範囲
-SliderShininessMax=20
-SliderShininessMin=0
-SliderOutlineWidthMax=0.1
-SliderOutlineWidthMin=0
-SliderRimPowerMax=200
-SliderRimPowerMin=-200
-SliderRimShiftMax=5
-SliderRimShiftMin=-5
-SliderHiRateMax=1
-SliderHiRateMin=0
-SliderHiPowMax=50
-SliderHiPowMin=0.001
-SliderFloatVal1Max=300
-SliderFloatVal1Min=0
-SliderFloatVal2Max=15
-SliderFloatVal2Min=-15
-SliderFloatVal3Max=1
-SliderFloatVal3Min=0
-; ToonTamp/ShadowRateToonのドロップダウンリストの
-; 追加texファイル(カンマ区切り、.tex不要)
-ToonTexAddon=toonGold,toonKuro,toonShiro
-;ToonComboAutoApply=true
-;EnableMask=true
 ~~~
 
 
-##### 記述例2
-以下の設定では、追加されたtoonを選択可能になります。(暫定処置）
+#### ○設定例２: 通常版・Chu-B版ともに、エディット画面と撮影モードで動作しないようにする場合
 
 ~~~ ini
 ; 設定ファイル
 [Config]
-ToonTexAddon=toonblackmm1,toonblackm1,toongraymm1,toongraym1,toonpurplemm1,toonpurplem1,toonredmmm1,toonredmm1,toonredm1,toonyellowa4,toondressmm_shadow,toondressm_shadow
+; 強制的に無効化するシーン番号
+DisableScenes=5,27
+; 強制的に無効化するシーン番号(ChuB版)
+DisableOHScenes=4,21
 ~~~
