@@ -44,6 +44,15 @@ iniファイルの項目を以下に示す。
 |EditFloatVal2Min      | float | -50       | FloatValue2テキスト入力最小値
 |EditFloatVal3Max      | float |  50       | FloatValue3テキスト入力最大値
 |EditFloatVal3Min      | float |   0       | FloatValue3テキスト入力最小値
+|EditShininessFormat   | string| F2        | Shininessテキスト入力フォーマット(0.2.9.5～)
+|EditOutlineWidthFormat| string| F5        | OutlineWidthテキスト入力入力フォーマット(0.2.9.5～)
+|EditRimPowerFormat    | string| F3        | RimPowerテキスト入力フォーマット(0.2.9.5～)
+|EditRimShiftFormat    | string| F5        | RimShiftテキスト入力フォーマット(0.2.9.5～)
+|EditHiRateFormat      | string| F2        | HiRateテキスト入力フォーマット(0.2.9.5～)
+|EditHiPowFormat       | string| F4        | HiPowテキスト入力フォーマット(0.2.9.5～)
+|EditFloatVal1Format   | string| F2        | FloatValue1テキスト入力フォーマット(0.2.9.5～)
+|EditFloatVal2Format   | string| F3        | FloatValue2テキスト入力フォーマット(0.2.9.5～)
+|EditFloatVal3Format   | string| F3        | FloatValue3テキスト入力フォーマット(0.2.9.5～)
 |ToonTex               | string|  --       | ドロップダウンtexリスト (0.2.9.0～)
 |ToonTexAddon          | string|  --       | ドロップダウン追加texリスト (0.1.0.1～)
 |ToonComboAutoApply    | bool  |  true     | ドロップダウン選択時に自動適用(0.2.2.0～)
