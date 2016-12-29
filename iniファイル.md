@@ -49,7 +49,7 @@ iniファイルの項目を以下に示す。
 |EditRimPowerFormat    | string| F3        | RimPowerテキスト入力フォーマット(0.2.9.5～)
 |EditRimShiftFormat    | string| F5        | RimShiftテキスト入力フォーマット(0.2.9.5～)
 |EditHiRateFormat      | string| F2        | HiRateテキスト入力フォーマット(0.2.9.5～)
-|EditHiPowFormat       | string| F4        | HiPowテキスト入力フォーマット(0.2.9.5～)
+|EditHiPowFormat       | string| F5        | HiPowテキスト入力フォーマット(0.2.9.5～)
 |EditFloatVal1Format   | string| F2        | FloatValue1テキスト入力フォーマット(0.2.9.5～)
 |EditFloatVal2Format   | string| F3        | FloatValue2テキスト入力フォーマット(0.2.9.5～)
 |EditFloatVal3Format   | string| F3        | FloatValue3テキスト入力フォーマット(0.2.9.5～)
