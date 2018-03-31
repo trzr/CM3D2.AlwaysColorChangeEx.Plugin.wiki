@@ -65,7 +65,7 @@ iniファイルの項目を以下に示す。
 |DisableOHScenes       | string | -        | 0.2.9.0| Chu-B版で無効化するシーン番号（カンマ区切り）
 
 * **シーン番号について**  
-指定するシーン番号については、TexAnimatorの[Wiki](https://github.com/trzr/CM3D2.TexAnimator.Plugin/wiki/Scene)を参照してください。  
+指定するシーン番号については、[[Scene|Scene]] を参照してください。  
 0.2.9.6以降では、プログラム内部で扱っていない未知のシーン番号となった場合、デフォルトで有効となります。  
 また、EnableSenes,DisableScenes両方に同番号を指定した場合、EnableSenesが優先となります。
 
