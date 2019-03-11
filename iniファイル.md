@@ -66,6 +66,20 @@ iniファイルの項目を以下に示す。
 |EnableOHScenes        | string | -        | 0.2.9.0| Chu-B版で有効化するシーン番号（カンマ区切り）
 |DisableOHScenes       | string | -        | 0.2.9.0| Chu-B版で無効化するシーン番号（カンマ区切り）
 
+
+| キー                | 型     |デフォルト| 説明            
+|:--------------------|:------:|:--------:|:----------------
+| EnableTexAnimator   | bool   | false    | TexAnimator機能の有効化
+| AnimeFPS            | int    | 30       | テクスチャのデフォルト切替え間隔<br>CM3D2側の描画速度にも影響をうけます
+| DetectRate          | int    | 60       | 更新検知間隔.単位はフレーム
+| TextureScaleRestore | bool   | false    | テクスチャのオフセット/スケールのリセット機能
+
+<!--
+| SliderFPSMax        | float  | 80       | アニメーション切替え速度スライダー最大値
+| SliderFPSFormat     | string | F3       | スライダーの表記フォーマット<br>（書式はC#の数値書式）
+| SliderScrollFormat  | string | F5       | スライダー(スクロール)の表記フォーマット<br>（書式はC#の数値書式）
+-->
+
 * **シーン番号について**  
 指定するシーン番号については、[[Scene|Scene]] を参照してください。  
 0.2.9.6以降では、プログラム内部で扱っていない未知のシーン番号となった場合、デフォルトで有効となります。  
