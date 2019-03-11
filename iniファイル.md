@@ -67,12 +67,12 @@ iniファイルの項目を以下に示す。
 |DisableOHScenes       | string | -        | 0.2.9.0| Chu-B版で無効化するシーン番号（カンマ区切り）
 
 
-| キー                | 型     |デフォルト| 説明            
-|:--------------------|:------:|:--------:|:----------------
-| EnableTexAnimator   | bool   | false    | TexAnimator機能の有効化
-| AnimeFPS            | int    | 30       | テクスチャのデフォルト切替え間隔<br>CM3D2側の描画速度にも影響をうけます
-| DetectRate          | int    | 60       | 更新検知間隔.単位はフレーム
-| TextureScaleRestore | bool   | false    | テクスチャのオフセット/スケールのリセット機能
+| キー                 | 型     | デフォルト  | 対応版   | 説明 
+|:--------------------|:------:|:--------:|:-------:|:----------------
+| EnableTexAnimator   | bool   | false    | 0.3.3.0 | TexAnimator機能の有効化
+| AnimeFPS            | int    | 30       | 0.3.3.0 | テクスチャのデフォルト切替え間隔<br>CM3D2側の描画速度にも影響をうけます
+| DetectRate          | int    | 60       | 0.3.3.0 | 更新検知間隔.単位はフレーム
+| TextureScaleRestore | bool   | false    | 0.3.3.0 | テクスチャのオフセット/スケールのリセット機能
 
 <!--
 | SliderFPSMax        | float  | 80       | アニメーション切替え速度スライダー最大値
